@@ -1,0 +1,86 @@
+LibraryManager – Personal Library Manager
+
+Project: Personal Library Manager
+Language: Java
+GUI Framework: Java Swing
+IDE: IntelliJ IDEA
+
+ Project Description
+
+LibraryManager is a Java-based desktop application designed to help users organize and manage library items. It uses a graphical user interface built with Java Swing and applies Object-Oriented Programming (OOP) principles to organize its classes and functionality.
+
+The project demonstrates the use of classes, inheritance, abstraction, interfaces, and encapsulation through different library-related objects.
+
+ Features
+
+- Manage library items through a graphical user interface.
+- Represent different library materials, including books and magazines.
+- Use reusable classes and methods for organizing library data.
+- Apply object-oriented programming principles.
+- Provide a desktop interface using Java Swing.
+
+Technologies Used
+
+- Java
+- Java Swing
+- IntelliJ IDEA
+- Git and GitHub
+
+Project Structure
+
+```text
+
+├── .gitignore
+└── README.mdLibraryManager/
+│
+├── src/
+│   └── com/
+│       └── library/
+│           ├── Main.java
+│           │
+│           ├── model/
+│           │   ├── Book.java
+│           │   ├── Borrowable.java
+│           │   ├── LibraryItem.java
+│           │   └── Magazine.java
+│           │
+│           ├── service/
+│           │   └── Library.java
+│           │
+│           └── ui/
+│               └── KestrelFrame.java
+│
+├── docs/
+│   ├── screenshot.png
+│   └── uml.png
+│
+```
+
+## How to Run the Application
+
+1. Download or clone this repository from GitHub.
+2. Open IntelliJ IDEA.
+3. Select File → Open and choose the LibraryManager project folder.
+4. Allow IntelliJ IDEA to load and configure the project.
+5. Navigate to `src/com/library/Main.java`.
+6. Open `Main.java`.
+7. Click the Run button to launch the application.
+
+  Reflection
+
+Developing the LibraryManager application helped me understand more about how Object Oriented Programming works in an actual Java project. At first, i had some difficulties organizing the classes and understanding how each of them works together. I also encountered some challenges in making sure that the GUI was properly connected to the main functionality of the program.
+
+While working on this project, i learned how to organize a Java application using different packages for models, services and user interface components. I also applied the different OOP concepts, such as encapsulation, inheritance and abstraction. For example, inheritance was used in the relationship between the LibraryItem class and its subclasses, Book and Magazine. I also learned how interfaces work through the Borrowable interface, which defines behaviors that certain classes can implement.
+
+Another thing i learned was how to use Java Swing in creating the graphical user interface. It helped me understand how buttons, user inputs and other components should work together with the program's logic.
+
+Overall, this project was a good learning experience for me. It improved my knowledge of Java programming and helped me understand OOP concepts better. I also became more familiar with using Git and GitHub for managing and tracking changes in my code. Even though I experienced some difficulties along the way, I learned a lot from the process, especially how different programming concepts are used together to create a working application.
+
+ Author
+
+Name: John D Angel P. Bartolome
+Section: CSIT 227 G8
+
+ Repository
+
+https://github.com/johndeee2020-prog/LibraryManager.git
